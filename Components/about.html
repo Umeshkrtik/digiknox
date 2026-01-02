@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DigiKnox | Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+      }
+      .dropdown {
+        display: none;
+      }
+      .dropdown.active {
+        display: block;
+      }
+
+    
+  
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+    }
+    .floating-img {
+      animation: float 2s ease-in-out infinite;
+    }
+  
+    </style>
+  </head>
+
+  <body class="wave-bg">
+  <!-- ✅ GLASS + DROPDOWN MERGED HEADER -->
+
+<header class="bg-white text-[#002060] shadow-md fixed top-0 left-0 w-full z-50">
+  <div class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+    <!-- Logo and Heading -->
+    <a href="index.html" class="flex items-center space-x-3">
+      <img src="../images/logo2.jpeg" alt="DigiKnox Logo" class="w-12 h-12 object-contain">
+      <span class="text-2xl font-bold tracking-wide">DigiKnox AI Soft Solutions</span>
+    </a>
+
+
+    <!-- Mobile Menu Button -->
+    <button id="mobileMenuBtn" class="lg:hidden focus:outline-none" aria-label="Toggle menu">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+        viewBox="0 0 24 24">
+        <path d="M4 6h16M4 12h16M4 18h16"></path>
+      </svg>
+    </button>
+
+    <!-- Navigation -->
+    <nav>
+      <ul id="navMenu" class="hidden lg:flex items-center space-x-8 text-blue-900 font-medium relative">
+        <li><a href="index.html" class="hover:text-orange-400">Home</a></li>
+        <li><a href="about.html" class="hover:text-orange-400">About</a></li>
+
+        <!-- Services Dropdown -->
+        <li class="relative">
+          <button id="servicesDropdownBtn"
+            class="flex items-center hover:text-orange-400 focus:outline-none"
+            aria-haspopup="true" aria-expanded="false">
+            Services
+            <svg class="w-4 h-4 ml-1 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+
+          <ul id="servicesMenu"
+            class="hidden absolute left-0 mt-2 bg-white text-gray-700 rounded-lg shadow-lg w-56 transition-all"
+            aria-label="submenu">
+            <li><a href="../Services/ai-development.html" class="block px-4 py-2 hover:bg-gray-100">AI Development</a></li>
+            <li><a href="../Services/iot-development.html" class="block px-4 py-2 hover:bg-gray-100">IoT Development</a></li>
+            <li><a href="../Services/erp-solutions.html" class="block px-4 py-2 hover:bg-gray-100">ERP Solutions</a></li>
+            <li><a href="../Services/mobile-app-development.html" class="block px-4 py-2 hover:bg-gray-100">Mobile App Development</a></li>
+            <li><a href="../Services/website-development.html" class="block px-4 py-2 hover:bg-gray-100">Website Development</a></li>
+            <li><a href="../Services/software-development.html" class="block px-4 py-2 hover:bg-gray-100">Software Development</a></li>
+          </ul>
+        </li>
+
+        
+        <!-- Technology Dropdown -->
+        <li class="relative">
+          <button id="techDropdownBtn"
+            class="flex items-center hover:text-orange-400 focus:outline-none"
+            aria-haspopup="true" aria-expanded="false">
+            Technology
+            <svg class="w-4 h-4 ml-1 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+
+         <ul id="techMenu"
+  class="hidden absolute left-0 mt-2 bg-white text-gray-700 rounded-lg shadow-lg w-56 transition-all"
+  aria-label="submenu">
+
+  <!-- Frontend -->
+  <li>
+    <a href="../technology/frontend.html"
+      class="block px-4 py-2 hover:bg-gray-100">
+    Frontend
+    </a>
+  </li>
+
+  <!-- Backend -->
+  <li>
+    <a href="../technology/backed.html"
+      class="block px-4 py-2 hover:bg-gray-100">
+            Backend
+
+    </a>
+  </li>
+
+  <!-- UI/UX Desinging-->
+  <li>
+    <a href="../technology/reactjs.html"
+      class="block px-4 py-2 hover:bg-gray-100">
+      UI/UX Design
+    </a>
+  </li>
+
+  
+  <!-- Cloud Computing  -->
+  <li>
+    <a href="../technology/Aws.html"
+      class="block px-4 py-2 hover:bg-gray-100">
+  cloud 
+    </a>
+  </li>
+
+</ul>
+
+
+        <li><a href="career.html" class="hover:text-orange-400">Career</a></li>
+        <li>
+          <a href="contact.html"
+            class="bg-orange-500 hover:bg-orange-600 text-white font-semibold px-4 py-2 rounded-full transition">
+            Contact
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="lg:hidden bg-[#002060] text-white px-6 py-4 hidden">
+    <ul class="space-y-4 font-medium">
+      <li><a href="index.html" class="block hover:text-orange-400">Home</a></li>
+      <li><a href="about.html" class="block hover:text-orange-400">About</a></li>
+
+      <!-- Mobile Services Dropdown -->
+      <li>
+        <button id="mobileServicesBtn"
+          class="w-full flex justify-between items-center hover:text-orange-400 focus:outline-none">
+          Services
+          <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+            xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        <ul id="mobileServicesMenu" class="hidden mt-2 space-y-2 pl-4 border-l border-gray-300 text-gray-200">
+          <li><a href="../Services/ai-development.html" class="block hover:text-orange-400">AI Development</a></li>
+          <li><a href="../Services/iot-development.html" class="block hover:text-orange-400">IoT Development</a></li>
+          <li><a href="../Services/erp-solutions.html" class="block hover:text-orange-400">ERP Solutions</a></li>
+          <li><a href="../Services/mobile-app-development.html" class="block hover:text-orange-400">Mobile App Development</a></li>
+          <li><a href="../Services/website-development.html" class="block hover:text-orange-400">Website Development</a></li>
+          <li><a href="../Services/software-development.html" class="block hover:text-orange-400">Software Development</a></li>
+        </ul>
+      </li>
+
+      <!-- Mobile Technology Dropdown -->
+      <li>
+        <button id="mobileTechBtn"
+          class="w-full flex justify-between items-center hover:text-orange-400 focus:outline-none">
+          Technology
+          <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+            xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+       <ul id="mobileTechMenu" class="hidden bg-gray-900 rounded-lg mt-2 py-2 space-y-1 text-gray-100">
+  <li>
+    <a href="../technology/python.html" class="block px-4 py-2 hover:bg-gray-800 hover:text-orange-400">
+      Python
+    </a>
+  </li>
+
+  <li>
+    <a href="../technology/nodejs.html" class="block px-4 py-2 hover:bg-gray-800 hover:text-orange-400">
+      Node JS
+    </a>
+  </li>
+
+  <li>
+    <a href="../technology/reactjs.html" class="block px-4 py-2 hover:bg-gray-800 hover:text-orange-400">
+      React JS
+    </a>
+  </li>
+
+  <li>
+    <a href="../technology/Aws.html" class="block px-4 py-2 hover:bg-gray-800 hover:text-orange-400">
+      AWS Cloud
+    </a>
+  </li>
+
+  <li>
+    <a href="../technology/frontend.html" class="block px-4 py-2 hover:bg-gray-800 hover:text-orange-400">
+      Frontend
+    </a>
+  </li>
+
+  <li>
+    <a href="../technology/backed.html" class="block px-4 py-2 hover:bg-gray-800 hover:text-orange-400">
+      Backend
+    </a>
+  </li>
+
+  <li>
+    <a href="../technology/Doubtnet.html" class="block px-4 py-2 hover:bg-gray-800 hover:text-orange-400">
+      DoubtNet
+    </a>
+  </li>
+
+  <li>
+    <a href="../technology/Devops.html" class="block px-4 py-2 hover:bg-gray-800 hover:text-orange-400">
+      DevOps
+    </a>
+  </li>
+</ul>
+
+      </li>
+
+      <li><a href="career.html" class="block hover:text-orange-400">Career</a></li>
+      <li><a href="contact.html"
+          class="block bg-orange-500 hover:bg-orange-600 text-white font-semibold px-4 py-2 rounded-full transition text-center">Contact</a></li>
+    </ul>
+  </div>
+</header>
+<!-- ===== SCRIPT ===== -->
+<script>
+  // ===== Desktop Dropdown: Services =====
+  const servicesDropdownBtn = document.getElementById("servicesDropdownBtn");
+  const servicesMenu = document.getElementById("servicesMenu");
+  servicesDropdownBtn.addEventListener("click", (e) => {
+    e.preventDefault();
+    servicesMenu.classList.toggle("hidden");
+    techMenu.classList.add("hidden");
+  });
+
+  // ===== Desktop Dropdown: Technology =====
+  const techDropdownBtn = document.getElementById("techDropdownBtn");
+  const techMenu = document.getElementById("techMenu");
+  techDropdownBtn.addEventListener("click", (e) => {
+    e.preventDefault();
+    techMenu.classList.toggle("hidden");
+    servicesMenu.classList.add("hidden");
+  });
+
+  // ===== Close dropdown when clicking outside =====
+  document.addEventListener("click", (e) => {
+    if (!e.target.closest("#servicesDropdownBtn") && !e.target.closest("#servicesMenu")) {
+      servicesMenu.classList.add("hidden");
+    }
+    if (!e.target.closest("#techDropdownBtn") && !e.target.closest("#techMenu")) {
+      techMenu.classList.add("hidden");
+    }
+  });
+
+  // ===== Mobile Menu Toggle =====
+  const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+  const mobileMenu = document.getElementById("mobileMenu");
+  mobileMenuBtn.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+  });
+
+  // ===== Mobile Dropdowns =====
+  const mobileServicesBtn = document.getElementById("mobileServicesBtn");
+  const mobileServicesMenu = document.getElementById("mobileServicesMenu");
+  mobileServicesBtn.addEventListener("click", () => {
+    mobileServicesMenu.classList.toggle("hidden");
+  });
+
+  const mobileTechBtn = document.getElementById("mobileTechBtn");
+  const mobileTechMenu = document.getElementById("mobileTechMenu");
+  mobileTechBtn.addEventListener("click", () => {
+    mobileTechMenu.classList.toggle("hidden");
+  });
+</script>
+
+    <!-- ABOUT US SECTION -->
+    <section
+      id="about"
+      class="w-full  mt-20 md:mt-18 py-20 px-6 md:px-16 lg:px-24 flex flex-col lg:flex-row items-center justify-between gap-12"
+    >
+      <!-- LEFT CONTENT -->
+      <div class="flex-1 space-y-6 text-left">
+        <h2 class="text-[80px] leading-[70px] font-extrabold text-black uppercase">
+          About<br />Us
+        </h2>
+
+        <div class="text-gray-700 space-y-3">
+          <p class="font-medium">
+            <span class="text-gray-800">Luxurious Interior and Industrial Design</span>
+          </p>
+          <p class="text-gray-600 leading-relaxed max-w-md">
+            Modern Elegance: Designs featuring clean lines, neutral palettes,
+            and high-quality materials.
+          </p>
+        </div>
+      </div>
+
+      <!-- RIGHT CONTENT -->
+      <div class="flex-1 flex flex-col gap-8 items-center lg:items-end">
+        <!-- Large Main Image -->
+        <div
+          class="w-full lg:w-[520px] rounded-2xl overflow-hidden shadow-md"
+        >
+          <img
+            src="../images/about2.jpg"
+            alt="Interior Design"
+            class="w-full h-[320px] object-cover"
+          />
+        </div>
+
+        <!-- Our Philosophy Section -->
+        <div
+          class="flex flex-col lg:flex-row items-center gap-6 bg-gray-50 rounded-2xl p-6 shadow-sm w-full lg:w-[520px]"
+        >
+          <img
+            src="../images/about3.jpg"
+            alt="Philosophy"
+            class="w-[150px] h-[100px] rounded-xl object-cover"
+          />
+
+          <div>
+            <h3 class="text-xl font-semibold text-orange-600 mb-2">
+              About us
+            </h3>
+            <p class="text-gray-600 text-sm leading-relaxed">
+              At Britto Charette, we believe in creating luxurious,
+              personalized environments that reflect our clients’ tastes and
+              lifestyles.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+    <section class="relative bg-white text-gray-900 py-20 px-6 lg:px-16 overflow-hidden">
+  <!-- Background Texture -->
+  <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-4 bg-repeat"></div>
+
+  <div class="relative z-10 grid lg:grid-cols-2 gap-12 items-center">
+
+    <!-- Left Content -->
+    <div>
+      <h5 class="text-orange-600 uppercase tracking-widest font-bold mb-3">Our Story</h5>
+      <h2 class="text-4xl lg:text-5xl font-extrabold leading-tight mb-6">
+        Empowering Your Business With 
+        <span class="text-orange-600">Cutting-Edge IT Solutions</span>.
+       
+      </h2>
+      <p class="text-gray-700 mb-8">
+        From cloud infrastructure to AI-driven applications — we deliver technology that drives growth,
+        reliability, and innovation. Our experts craft custom IT solutions to keep your business ahead
+        of the curve.
+      </p>
+
+      <!-- Stats -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-6 text-center">
+        <div>
+          <h3 class="text-3xl font-bold text-gray-900">10+</h3>
+          <p class="text-gray-600 text-sm">Deployments</p>
+        </div>
+        <div>
+          <h3 class="text-3xl font-bold text-gray-900">15+</h3>
+          <p class="text-gray-600 text-sm">Happy Clients</p>
+        </div>
+        <div>
+          <h3 class="text-3xl font-bold text-gray-900">12+</h3>
+          <p class="text-gray-600 text-sm">Years of Innovation</p>
+        </div>
+        <div>
+          <h3 class="text-3xl font-bold text-gray-900">50+</h3>
+          <p class="text-gray-600 text-sm">Tech Awards</p>
+        </div>
+      </div>
+
+    
+    </div>
+
+    <!-- Right Images -->
+    <div class="flex flex-col gap-6">
+      <div class="grid grid-cols-2 gap-4">
+        <div class="relative overflow-hidden rounded-lg group">
+          <img src="../images/development.jpg"
+               alt="Developer Working"
+               class="rounded-lg object-cover w-full h-48">
+          <div class="absolute bottom-3 left-3 text-sm text-white">
+            <span class="bg-black/60 px-2 py-1 rounded mr-2">AI</span>
+            <span class="bg-black/60 px-2 py-1 rounded">Cloud</span>
+          </div>
+        </div>
+
+        <div class="relative overflow-hidden rounded-lg group">
+          <img src="../images/IT3.jpg"
+               alt="Team Collaboration"
+               class="rounded-lg object-cover w-full h-48">
+          <div class="absolute bottom-3 left-3 text-sm text-white">
+            <span class="bg-black/60 px-2 py-1 rounded mr-2">Cybersecurity</span>
+            <span class="bg-black/60 px-2 py-1 rounded">DevOps</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="relative overflow-hidden rounded-lg group">
+        <img src="../images/IT1.jpg "
+             alt="IT Team Discussion"
+             class="rounded-lg object-cover w-full h-64 ">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="relative bg-white text-black py-20 px-6 lg:px-16 overflow-hidden">
+  <div class="relative z-10 grid lg:grid-cols-2 gap-10 items-center">
+
+<!-- Left Image (Moved from right to left) -->
+<div class="relative flex justify-center order-first lg:order-first">
+  <div class="relative rounded-2xl overflow-hidden">
+    <img
+      src="../images/IT2.jpg"
+      alt="IT Team Discussion"
+      class="w-full h-[400px] floating-img "
+    >
+    <div
+      class="absolute bottom-6 right-6 w-16 h-16 bg-red-600 flex items-center justify-center rounded-full text-sm font-semibold text-white rotate-[-15deg] shadow-lg">
+      IT<br>Expertise
+    </div>
+  </div>
+</div>
+
+
+    <!-- Right Content (Moved from left to right) -->
+    <div class="order-last lg:order-last text-right">
+      <h5 class="uppercase text-orange-600 tracking-widest font-bold mb-3">Our Story</h5>
+      <h2 class="text-4xl lg:text-5xl font-extrabold leading-tight mb-6">
+        Your Gateway To <span class="text-orange-600">Digital Excellence</span><br>
+        Build Smart. Scale Fast. Securely.
+      </h2>
+      <p class="text-gray-400 mb-8">
+        From cloud infrastructure to AI automation, DigiKnox IT Solutions empowers enterprises 
+        with innovative technologies that enhance efficiency, scalability, and security.  
+        Our mission is to craft intelligent digital ecosystems that drive transformation and long-term success.
+      </p>
+
+      <!-- Know More Button (Link to about page) -->
+      <a href="about.html"
+         class="inline-block bg-orange-600 text-white px-6 py-3 rounded-md font-medium hover:bg-blue-900 transition">
+         Know More
+      </a>
+
+      <!-- Timeline -->
+      <div class="mt-12">
+        <div class="relative flex items-center justify-between max-w-3xl mx-auto">
+          <!-- Line -->
+          <div class="absolute top-1/2 left-0 w-full h-1 bg-gray-700 -translate-y-1/2"></div>
+
+          <!-- Timeline Dots -->
+          <div class="relative flex flex-col items-center">
+            <div class="w-4 h-4 bg-orange-600 rounded-full border-2 border-gray-900"></div>
+            <p class="mt-3 text-sm text-gray-400 text-center">
+              <span class="font-bold text-black">2005</span><br>
+              Foundation & Vision
+            </p>
+          </div>
+
+          <div class="relative flex flex-col items-center">
+            <div class="w-4 h-4 bg-orange-600 rounded-full border-2 border-gray-900"></div>
+            <p class="mt-3 text-sm text-gray-400 text-center">
+              <span class="font-bold text-black">2010</span><br>
+              Cloud Integration
+            </p>
+          </div>
+
+          <div class="relative flex flex-col items-center">
+            <div class="w-4 h-4 bg-orange-600 rounded-full border-2 border-gray-900"></div>
+            <p class="mt-3 text-sm text-gray-400 text-center">
+              <span class="font-bold text-black ">2018</span><br>
+              AI & Automation
+            </p>
+          </div>
+
+          <div class="relative flex flex-col items-center ">
+            <div class="w-4 h-4 bg-orange-600 rounded-full border-2 border-gray-900"></div>
+            <p class="mt-3 text-sm text-gray-400 text-center">
+              <span class="font-bold text-black">2025</span><br>
+              Global IT Solutions
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+    <footer class="bg-[#002060] text-white text-center py-5">
+      <p>© 2025 DigiKnox. All Rights Reserved.</p>
+    </footer  >
+  </body>
+</html>

@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DigiKnox | Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+      }
+      .dropdown {
+        display: none;
+      }
+      .dropdown.active {
+        display: block;
+      }
+    </style>
+  </head>
+
+  <body class="wave-bg">  <!-- ✅ GLASS + DROPDOWN MERGED HEADER -->
+
+  <header class="bg-white text-[#002060] shadow-md fixed top-0 left-0 w-full z-50">
+  <div class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+    <!-- Logo and Heading -->
+    <a href="index.html" class="flex items-center space-x-3">
+      <img src="../images/logo2.jpeg" alt="DigiKnox Logo" class="w-12 h-12 object-contain">
+      <span class="text-2xl font-bold tracking-wide">DigiKnox AI Soft Solutions</span>
+    </a>
+
+
+    <!-- Mobile Menu Button -->
+    <button id="mobileMenuBtn" class="lg:hidden focus:outline-none" aria-label="Toggle menu">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+        viewBox="0 0 24 24">
+        <path d="M4 6h16M4 12h16M4 18h16"></path>
+      </svg>
+    </button>
+
+    <!-- Navigation -->
+    <nav>
+      <ul id="navMenu" class="hidden lg:flex items-center space-x-8 text-blue-900 font-medium relative">
+        <li><a href="index.html" class="hover:text-orange-400">Home</a></li>
+        <li><a href="about.html" class="hover:text-orange-400">About</a></li>
+
+        <!-- Services Dropdown -->
+        <li class="relative">
+          <button id="servicesDropdownBtn"
+            class="flex items-center hover:text-orange-400 focus:outline-none"
+            aria-haspopup="true" aria-expanded="false">
+            Services
+            <svg class="w-4 h-4 ml-1 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+
+          <ul id="servicesMenu"
+            class="hidden absolute left-0 mt-2 bg-white text-gray-700 rounded-lg shadow-lg w-56 transition-all"
+            aria-label="submenu">
+            <li><a href="../Services/ai-development.html" class="block px-4 py-2 hover:bg-gray-100">AI Development</a></li>
+            <li><a href="../Services/iot-development.html" class="block px-4 py-2 hover:bg-gray-100">IoT Development</a></li>
+            <li><a href="../Services/erp-solutions.html" class="block px-4 py-2 hover:bg-gray-100">ERP Solutions</a></li>
+            <li><a href="../Services/mobile-app-development.html" class="block px-4 py-2 hover:bg-gray-100">Mobile App Development</a></li>
+            <li><a href="../Services/website-development.html" class="block px-4 py-2 hover:bg-gray-100">Website Development</a></li>
+            <li><a href="../Services/software-development.html" class="block px-4 py-2 hover:bg-gray-100">Software Development</a></li>
+          </ul>
+        </li>
+
+       
+        <!-- Technology Dropdown -->
+        <li class="relative">
+          <button id="techDropdownBtn"
+            class="flex items-center hover:text-orange-400 focus:outline-none"
+            aria-haspopup="true" aria-expanded="false">
+            Technology
+            <svg class="w-4 h-4 ml-1 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+
+         <ul id="techMenu"
+  class="hidden absolute left-0 mt-2 bg-white text-gray-700 rounded-lg shadow-lg w-56 transition-all"
+  aria-label="submenu">
+
+  <!-- Frontend -->
+  <li>
+    <a href="../technology/frontend.html"
+      class="block px-4 py-2 hover:bg-gray-100">
+    Frontend
+    </a>
+  </li>
+
+  <!-- Backend -->
+  <li>
+    <a href="../technology/backed.html"
+      class="block px-4 py-2 hover:bg-gray-100">
+            Backend
+
+    </a>
+  </li>
+
+  <!-- UI/UX Desinging-->
+  <li>
+    <a href="../technology/reactjs.html"
+      class="block px-4 py-2 hover:bg-gray-100">
+      UI/UX Design
+    </a>
+  </li>
+
+  
+  <!-- Cloud Computing  -->
+  <li>
+    <a href="../technology/Aws.html"
+      class="block px-4 py-2 hover:bg-gray-100">
+  cloud 
+    </a>
+  </li>
+
+</ul>
+
+
+        <li><a href="career.html" class="hover:text-orange-400">Career</a></li>
+        <li>
+          <a href="contact.html"
+            class="bg-orange-500 hover:bg-orange-600 text-white font-semibold px-4 py-2 rounded-full transition">
+            Contact
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="lg:hidden bg-[#002060] text-white px-6 py-4 hidden">
+    <ul class="space-y-4 font-medium">
+      <li><a href="index.html" class="block hover:text-orange-400">Home</a></li>
+      <li><a href="about.html" class="block hover:text-orange-400">About</a></li>
+
+      <!-- Mobile Services Dropdown -->
+      <li>
+        <button id="mobileServicesBtn"
+          class="w-full flex justify-between items-center hover:text-orange-400 focus:outline-none">
+          Services
+          <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+            xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        <ul id="mobileServicesMenu" class="hidden mt-2 space-y-2 pl-4 border-l border-gray-300 text-gray-200">
+          <li><a href="../Services/ai-development.html" class="block hover:text-orange-400">AI Development</a></li>
+          <li><a href="../Services/iot-development.html" class="block hover:text-orange-400">IoT Development</a></li>
+          <li><a href="../Services/erp-solutions.html" class="block hover:text-orange-400">ERP Solutions</a></li>
+          <li><a href="../Services/mobile-app-development.html" class="block hover:text-orange-400">Mobile App Development</a></li>
+          <li><a href="../Services/website-development.html" class="block hover:text-orange-400">Website Development</a></li>
+          <li><a href="../Services/software-development.html" class="block hover:text-orange-400">Software Development</a></li>
+        </ul>
+      </li>
+
+      <!-- Mobile Technology Dropdown -->
+      <li>
+        <button id="mobileTechBtn"
+          class="w-full flex justify-between items-center hover:text-orange-400 focus:outline-none">
+          Technology
+          <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+            xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+       <ul id="mobileTechMenu" class="hidden bg-gray-900 rounded-lg mt-2 py-2 space-y-1 text-gray-100">
+  <li>
+    <a href="../technology/python.html" class="block px-4 py-2 hover:bg-gray-800 hover:text-orange-400">
+      Python
+    </a>
+  </li>
+
+  <li>
+    <a href="../technology/nodejs.html" class="block px-4 py-2 hover:bg-gray-800 hover:text-orange-400">
+      Node JS
+    </a>
+  </li>
+
+  <li>
+    <a href="../technology/reactjs.html" class="block px-4 py-2 hover:bg-gray-800 hover:text-orange-400">
+      React JS
+    </a>
+  </li>
+
+  <li>
+    <a href="../technology/Aws.html" class="block px-4 py-2 hover:bg-gray-800 hover:text-orange-400">
+      AWS Cloud
+    </a>
+  </li>
+
+  <li>
+    <a href="../technology/frontend.html" class="block px-4 py-2 hover:bg-gray-800 hover:text-orange-400">
+      Frontend
+    </a>
+  </li>
+
+  <li>
+    <a href="../technology/backed.html" class="block px-4 py-2 hover:bg-gray-800 hover:text-orange-400">
+      Backend
+    </a>
+  </li>
+
+  <li>
+    <a href="../technology/Doubtnet.html" class="block px-4 py-2 hover:bg-gray-800 hover:text-orange-400">
+      DoubtNet
+    </a>
+  </li>
+
+  <li>
+    <a href="../technology/Devops.html" class="block px-4 py-2 hover:bg-gray-800 hover:text-orange-400">
+      DevOps
+    </a>
+  </li>
+</ul>
+
+      </li>
+
+      <li><a href="../Components/career.html" class="block hover:text-orange-400">Career</a></li>
+      <li><a href="../Components/contact.html"
+          class="block bg-orange-500 hover:bg-orange-600 text-white font-semibold px-4 py-2 rounded-full transition text-center">Contact</a></li>
+    </ul>
+  </div>
+
+  </div>
+</header>
+
+<!-- ===== SCRIPT ===== -->
+<script>
+  // ===== Desktop Dropdown: Services =====
+  const servicesDropdownBtn = document.getElementById("servicesDropdownBtn");
+  const servicesMenu = document.getElementById("servicesMenu");
+  servicesDropdownBtn.addEventListener("click", (e) => {
+    e.preventDefault();
+    servicesMenu.classList.toggle("hidden");
+    techMenu.classList.add("hidden");
+  });
+
+  // ===== Desktop Dropdown: Technology =====
+  const techDropdownBtn = document.getElementById("techDropdownBtn");
+  const techMenu = document.getElementById("techMenu");
+  techDropdownBtn.addEventListener("click", (e) => {
+    e.preventDefault();
+    techMenu.classList.toggle("hidden");
+    servicesMenu.classList.add("hidden");
+  });
+
+  // ===== Close dropdown when clicking outside =====
+  document.addEventListener("click", (e) => {
+    if (!e.target.closest("#servicesDropdownBtn") && !e.target.closest("#servicesMenu")) {
+      servicesMenu.classList.add("hidden");
+    }
+    if (!e.target.closest("#techDropdownBtn") && !e.target.closest("#techMenu")) {
+      techMenu.classList.add("hidden");
+    }
+  });
+
+  // ===== Mobile Menu Toggle =====
+  const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+  const mobileMenu = document.getElementById("mobileMenu");
+  mobileMenuBtn.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+  });
+
+  // ===== Mobile Dropdowns =====
+  const mobileServicesBtn = document.getElementById("mobileServicesBtn");
+  const mobileServicesMenu = document.getElementById("mobileServicesMenu");
+  mobileServicesBtn.addEventListener("click", () => {
+    mobileServicesMenu.classList.toggle("hidden");
+  });
+
+  const mobileTechBtn = document.getElementById("mobileTechBtn");
+  const mobileTechMenu = document.getElementById("mobileTechMenu");
+  mobileTechBtn.addEventListener("click", () => {
+    mobileTechMenu.classList.toggle("hidden");
+  });
+</script>
+
+
+<section class="py-20 px-8 lg:px-24 bg-cover bg-center bg-no-repeat bg-[url('../images/career1.jpg')]">
+  <div class="bg-black/50 p-10 rounded-2xl backdrop-blur-sm max-w-2xl">
+    <h2 class="text-5xl md:text-6xl font-bold text-orange-600 leading-tight mb-4">
+      Join DigiKnox AI Soft Solutions
+    </h2>
+    <p class="text-gray-200 text-lg leading-relaxed">
+      Be part of a fast-growing team building AI-powered digital products, modern software
+      solutions, and world-class marketing ecosystems.
+    </p>
+  </div>
+</section>
+
+<!-- About Careers -->
+<section class="py-20 px-8 md:px-20 bg-white">
+  <h3 class="text-4xl font-bold text-center text-[#001b75] mb-6">
+    Build the Future With Us
+  </h3>
+
+  <p class="max-w-4xl mx-auto text-center text-gray-600 mb-12 text-lg leading-relaxed">
+    At <strong>DigiKnox AI Soft Solutions</strong>, we empower innovators, creators, and
+    problem-solvers to shape the future of AI, digital transformation, and software engineering.
+    Join a culture where creativity meets technology — and where your ideas turn into real-world
+    impact.
+  </p>
+
+  <!-- Job Roles -->
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-10 mt-10">
+
+    <!-- Card 1 -->
+    <div class="group relative p-[2px] rounded-3xl bg-gradient-to-br from-[#001b75] to-transparent hover:from-[#001b75] hover:to-[#00a2ff] transition-all duration-500 ease-out">
+      <div class="p-8 rounded-3xl bg-white shadow-lg border border-gray-100 
+          group-hover:shadow-2xl group-hover:-translate-y-3 group-hover:scale-[1.03]
+          transition-all duration-500 ease-out">
+        <h4 class="text-2xl font-semibold text-orange-600 mb-3">AI Engineer</h4>
+        <p class="text-gray-600 mb-4">
+          Work on LLM-based systems, automation pipelines, and AI-powered customer solutions.
+        </p>
+        <a href="../Components/contact.html" class="text-orange-600 font-medium hover:underline">Apply Now →</a>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="group relative p-[2px] rounded-3xl bg-gradient-to-br from-[#001b75] to-transparent hover:from-[#001b75] hover:to-[#00a2ff] transition-all duration-500 ease-out">
+      <div class="p-8 rounded-3xl bg-white shadow-lg border border-gray-100 
+          group-hover:shadow-2xl group-hover:-translate-y-3 group-hover:scale-[1.03]
+          transition-all duration-500 ease-out">
+        <h4 class="text-2xl font-semibold text-orange-600 mb-3">Frontend Developer</h4>
+        <p class="text-gray-600 mb-4">
+          Build high-performance UI using React, Tailwind, and modern frontend technologies.
+        </p>
+        <a href="../Components/contact.html" class="text-orange-600 font-medium hover:underline">Apply Now →</a>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="group relative p-[2px] rounded-3xl bg-gradient-to-br from-[#001b75] to-transparent hover:from-[#001b75] hover:to-[#00a2ff] transition-all duration-500 ease-out">
+      <div class="p-8 rounded-3xl bg-white shadow-lg border border-gray-100 
+          group-hover:shadow-2xl group-hover:-translate-y-3 group-hover:scale-[1.03]
+          transition-all duration-500 ease-out">
+        <h4 class="text-2xl font-semibold text-orange-600 mb-3">Digital Marketing Expert</h4>
+        <p class="text-gray-600 mb-4">
+          Lead SEO, PPC, branding, and data-driven digital growth for top global clients.
+        </p>
+        <a href="#" class="text-orange-600 font-medium hover:underline">Apply Now →</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- Benefits Section -->
+<section class="py-20 px-8 md:px-20 bg-gray-50">
+  <h3 class="text-4xl text-center font-bold text-[#001b75] mb-12">
+    Why Work at DigiKnox?
+  </h3>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+    <div class="p-8 rounded-2xl bg-white shadow-md border border-gray-200 
+        hover:-translate-y-2 hover:shadow-xl hover:scale-[1.03]
+        transition-all duration-500 ease-out">
+      <h4 class="text-xl font-semibold text-orange-600 mb-2">Flexible & Hybrid Work</h4>
+      <p class="text-gray-600">Work from anywhere and enjoy freedom with responsibility.</p>
+    </div>
+
+    <div class="p-8 rounded-2xl bg-white shadow-md border border-gray-200 
+        hover:-translate-y-2 hover:shadow-xl hover:scale-[1.03]
+        transition-all duration-500 ease-out">
+      <h4 class="text-xl font-semibold text-orange-600 mb-2">Growth-Focused Culture</h4>
+      <p class="text-gray-600">Upskill through AI, coding, and marketing workshops.</p>
+    </div>
+
+    <div class="p-8 rounded-2xl bg-white shadow-md border border-gray-200 
+        hover:-translate-y-2 hover:shadow-xl hover:scale-[1.03]
+        transition-all duration-500 ease-out">
+      <h4 class="text-xl font-semibold text-orange-600 mb-2">Work With Modern Tech</h4>
+      <p class="text-gray-600">AI, ML, automation, full-stack dev, cloud, and more.</p>
+    </div>
+
+    <div class="p-8 rounded-2xl bg-white shadow-md border border-gray-200 
+        hover:-translate-y-2 hover:shadow-xl hover:scale-[1.03]
+        transition-all duration-500 ease-out">
+      <h4 class="text-xl font-semibold text-orange-600 mb-2">Friendly Creative Team</h4>
+      <p class="text-gray-600">Collaborate with passionate, creative professionals.</p>
+    </div>
+
+    <div class="p-8 rounded-2xl bg-white shadow-md border border-gray-200 
+        hover:-translate-y-2 hover:shadow-xl hover:scale-[1.03]
+        transition-all duration-500 ease-out">
+      <h4 class="text-xl font-semibold text-orange-600 mb-2">Performance Bonuses</h4>
+      <p class="text-gray-600">We reward effort, innovation, and excellence.</p>
+    </div>
+
+    <div class="p-8 rounded-2xl bg-white shadow-md border border-gray-200 
+        hover:-translate-y-2 hover:shadow-xl hover:scale-[1.03]
+        transition-all duration-500 ease-out">
+      <h4 class="text-xl font-semibold text-orange-600 mb-2">AI-Driven Environment</h4>
+      <p class="text-gray-600">Work with cutting-edge tools that simplify workflow.</p>
+    </div>
+
+  </div>
+</section>
+<section class="py-20 px-6 md:px-24 bg-white">
+  
+  <!-- Heading -->
+  <h2 class="text-4xl font-bold text-blue-900 text-center mb-10">
+    About DigiKnox AI Soft Solutions
+  </h2>
+
+  <!-- Paragraphs Wrapper -->
+  <div class="max-w-5xl mx-auto text-gray-700 leading-relaxed space-y-6 text-[17px]">
+
+    <p>
+      DigiKnox AI Soft Solutions is a leading technology and digital innovation company, known for delivering 
+      high-performance solutions across artificial intelligence, digital marketing, cloud automation, and 
+      software development. With a strong focus on helping businesses grow, we provide end-to-end services 
+      including product engineering, data-driven marketing, AI integration, and enterprise-grade automation.
+    </p>
+
+    <p>
+      Starting with a vision to empower brands with intelligent digital transformation, DigiKnox has rapidly 
+      expanded its portfolio by offering creative, scalable, and automation-driven solutions that enhance 
+      business efficiency. Our AI models, marketing tools, custom-built software platforms, and digital 
+      ecosystems support multiple industries including e-commerce, education, healthcare, and real estate.  
+      With innovation at our core, we continue to push boundaries in modern technology.
+    </p>
+
+    <p>
+      These are transformative times for DigiKnox as we scale across new technologies and global markets.  
+      Our team is heavily invested in machine learning, automation frameworks, predictive analytics, and 
+      full-stack engineering to deliver next-generation digital capabilities. We continuously optimize our 
+      systems to provide clients with smarter workflows, improved user experiences, and measurable business 
+      outcomes.
+    </p>
+
+    <p>
+      At DigiKnox, people are our strongest advantage. Our team includes highly skilled engineers, designers, 
+      marketers, and AI specialists who bring creativity, passion, and technical excellence to every project.  
+      With an environment that encourages innovation, growth, and ownership, we work together to build 
+      products that not only perform but also create long-term value for our clients.  
+      We believe in culture, collaboration, and delivering results that exceed expectations.
+    </p>
+
+  </div>
+
+</section>
+
+
+
+
+
+
+
+    <!-- Footer -->
+    <footer class="bg-[#002060] text-white text-center py-5 mt-10">
+      <p>© 2025 DigiKnox. All Rights Reserved.</p>
+    </footer>
+  </body>
+</html>

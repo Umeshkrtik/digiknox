@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DigiKnox | Home</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+    }
+
+    .dropdown {
+      display: none;
+    }
+
+    .dropdown.active {
+      display: block;
+    }
+  </style>
+</head>
+
+<body class="wave-bg">
+  <!-- Header Section -->
+
+  <header class="bg-white text-[#002060] shadow-md fixed top-0 left-0 w-full z-50">
+    <div class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+      <!-- Logo and Heading -->
+      <a href="index.html" class="flex items-center space-x-3">
+        <img src="../images/logo2.jpeg" alt="DigiKnox Logo" class="w-12 h-12 object-contain">
+        <span class="text-2xl font-bold tracking-wide">DigiKnox AI Soft Solutions</span>
+      </a>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobileMenuBtn" class="lg:hidden focus:outline-none" aria-label="Toggle menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+          stroke-linejoin="round" viewBox="0 0 24 24">
+          <path d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+
+      <!-- Navigation -->
+      <nav>
+        <ul id="navMenu" class="hidden lg:flex items-center space-x-8 text-blue-900 font-medium relative">
+          <li><a href="../Components/index.html" class="hover:text-orange-400">Home</a></li>
+          <li><a href="../Components/about.html" class="hover:text-orange-400">About</a></li>
+
+          <!-- Services Dropdown -->
+          <li class="relative">
+            <button id="servicesDropdownBtn" class="flex items-center hover:text-orange-400 focus:outline-none"
+              aria-haspopup="true" aria-expanded="false">
+              Services
+              <svg class="w-4 h-4 ml-1 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+              </svg>
+            </button>
+
+            <ul id="servicesMenu"
+              class="hidden absolute left-0 mt-2 bg-white text-gray-700 rounded-lg shadow-lg w-56 transition-all"
+              aria-label="submenu">
+              <li><a href="../Services/ai-development.html" class="block px-4 py-2 hover:bg-gray-100">AI Development</a>
+              </li>
+              <li><a href="../Services/iot-development.html" class="block px-4 py-2 hover:bg-gray-100">IoT
+                  Development</a></li>
+              <li><a href="../Services/erp-solutions.html" class="block px-4 py-2 hover:bg-gray-100">ERP Solutions</a>
+              </li>
+              <li><a href="../Services/mobile-app-development.html" class="block px-4 py-2 hover:bg-gray-100">Mobile App
+                  Development</a></li>
+              <li><a href="../Services/website-development.html" class="block px-4 py-2 hover:bg-gray-100">Website
+                  Development</a></li>
+              <li><a href="../Services/software-development.html" class="block px-4 py-2 hover:bg-gray-100">Software
+                  Development</a></li>
+            </ul>
+          </li>
+
+          <!-- Technology Dropdown -->
+          <li class="relative">
+            <button id="techDropdownBtn" class="flex items-center hover:text-orange-400 focus:outline-none"
+              aria-haspopup="true" aria-expanded="false">
+              Technology
+              <svg class="w-4 h-4 ml-1 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+              </svg>
+            </button>
+
+            <ul id="techMenu"
+              class="hidden absolute left-0 mt-2 bg-white text-gray-700 rounded-lg shadow-lg w-56 transition-all"
+              aria-label="submenu">
+             <!-- Frontend -->
+  <li>
+    <a href="../technology/frontend.html"
+      class="block px-4 py-2 hover:bg-gray-100">
+    Frontend
+    </a>
+  </li>
+
+  <!-- Backend -->
+  <li>
+    <a href="../technology/backed.html"
+      class="block px-4 py-2 hover:bg-gray-100">
+            Backend
+
+    </a>
+  </li>
+
+  <!-- UI/UX Desingin-->
+  <li>
+    <a href="../technology/reactjs.html"
+      class="block px-4 py-2 hover:bg-gray-100">
+      UI/UX Design
+    </a>
+  </li>
+
+  
+  <!-- Cloud Computing  -->
+  <li>
+    <a href="../technology/Aws.html"
+      class="block px-4 py-2 hover:bg-gray-100">
+  cloud 
+    </a>
+
+          </li>
+          </ul>
+
+          <li><a href="../Components/career.html" class="hover:text-orange-400">Career</a></li>
+          <li>
+            <a href="../Components/contact.html"
+              class="bg-orange-500 hover:bg-orange-600 text-white font-semibold px-4 py-2 rounded-full transition">
+              Contact
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="lg:hidden bg-[#002060] text-white px-6 py-4 hidden">
+      <ul class="space-y-4 font-medium">
+        <li><a href="../Components/index.html" class="block hover:text-orange-400">Home</a></li>
+        <li><a href="../Components/about.html" class="block hover:text-orange-400">About</a></li>
+
+        <!-- Mobile Services Dropdown -->
+        <li>
+          <button id="mobileServicesBtn"
+            class="w-full flex justify-between items-center hover:text-orange-400 focus:outline-none">
+            Services
+            <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+          <ul id="mobileServicesMenu" class="hidden mt-2 space-y-2 pl-4 border-l border-gray-300 text-gray-200">
+            <li><a href="../Services/ai-development.html" class="block hover:text-orange-400">AI Development</a></li>
+            <li><a href="../Services/iot-development.html" class="block hover:text-orange-400">IoT Development</a></li>
+            <li><a href="../Services/erp-solutions.html" class="block hover:text-orange-400">ERP Solutions</a></li>
+            <li><a href="../Services/mobile-app-development.html" class="block hover:text-orange-400">Mobile App
+                Development</a></li>
+            <li><a href="../Services/website-development.html" class="block hover:text-orange-400">Website
+                Development</a></li>
+            <li><a href="../Services/software-development.html" class="block hover:text-orange-400">Software
+                Development</a></li>
+          </ul>
+        </li>
+
+        <!-- Mobile Technology Dropdown -->
+        <li>
+          <button id="mobileTechBtn"
+            class="w-full flex justify-between items-center hover:text-orange-400 focus:outline-none">
+            Technology
+            <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+          <ul id="mobileTechMenu" class="hidden mt-2 space-y-2 pl-4 border-l border-gray-300 text-gray-200">
+        <!-- Frontend -->
+  <li>
+    <a href="../technology/frontend.html"
+      class="block px-4 py-2 hover:bg-gray-100">
+    Frontend
+    </a>
+  </li>
+
+  <!-- Backend -->
+  <li>
+    <a href="../technology/backed.html"
+      class="block px-4 py-2 hover:bg-gray-100">
+            Backend
+
+    </a>
+  </li>
+
+  <!-- UI/UX Desingin-->
+  <li>
+    <a href="../technology/reactjs.html"
+      class="block px-4 py-2 hover:bg-gray-100">
+      UI/UX Design
+    </a>
+  </li>
+
+  
+  <!-- Cloud Computing  -->
+  <li>
+    <a href="../technology/Aws.html"
+      class="block px-4 py-2 hover:bg-gray-100">
+  cloud 
+    </a>
+  </li>
+</li>
+  </ul>
+
+        <li><a href="../Components/career.html" class="block hover:text-orange-400">Career</a></li>
+        <li><a href="../Components/contact.html"
+            class="block bg-orange-500 hover:bg-orange-600 text-white font-semibold px-4 py-2 rounded-full transition text-center">Contact</a>
+        </li>
+      
+      </ul>
+    </div>
+  </header>
+
+  <!-- ===== SCRIPT ===== -->
+  <script>
+    // ===== Desktop Dropdown: Services =====
+    const servicesDropdownBtn = document.getElementById("servicesDropdownBtn");
+    const servicesMenu = document.getElementById("servicesMenu");
+    servicesDropdownBtn.addEventListener("click", (e) => {
+      e.preventDefault();
+      servicesMenu.classList.toggle("hidden");
+      techMenu.classList.add("hidden");
+    });
+
+    // ===== Desktop Dropdown: Technology =====
+    const techDropdownBtn = document.getElementById("techDropdownBtn");
+    const techMenu = document.getElementById("techMenu");
+    techDropdownBtn.addEventListener("click", (e) => {
+      e.preventDefault();
+      techMenu.classList.toggle("hidden");
+      servicesMenu.classList.add("hidden");
+    });
+
+    // ===== Close dropdown when clicking outside =====
+    document.addEventListener("click", (e) => {
+      if (!e.target.closest("#servicesDropdownBtn") && !e.target.closest("#servicesMenu")) {
+        servicesMenu.classList.add("hidden");
+      }
+      if (!e.target.closest("#techDropdownBtn") && !e.target.closest("#techMenu")) {
+        techMenu.classList.add("hidden");
+      }
+    });
+
+    // ===== Mobile Menu Toggle =====
+    const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+    const mobileMenu = document.getElementById("mobileMenu");
+    mobileMenuBtn.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
+    });
+
+    // ===== Mobile Dropdowns =====
+    const mobileServicesBtn = document.getElementById("mobileServicesBtn");
+    const mobileServicesMenu = document.getElementById("mobileServicesMenu");
+    mobileServicesBtn.addEventListener("click", () => {
+      mobileServicesMenu.classList.toggle("hidden");
+    });
+
+    const mobileTechBtn = document.getElementById("mobileTechBtn");
+    const mobileTechMenu = document.getElementById("mobileTechMenu");
+    mobileTechBtn.addEventListener("click", () => {
+      mobileTechMenu.classList.toggle("hidden");
+    });
+  </script>
+  <section
+    class="w-full mt-20 md:mt-24 py-16 px-6 md:px-20 bg-gradient-to-r from-[#006c8a] via-[#0b7fa0] to-[#1c93b5] text-white">
+
+    <div class="grid md:grid-cols-2 gap-10 items-start">
+
+      <!-- LEFT CONTENT -->
+      <div>
+        <h2 class="text-4xl font-bold leading-tight mb-6">
+          Top React.js Development <br> Company in Noida Extension
+        </h2>
+
+        <p class="text-white/90 leading-relaxed mb-5">
+          React.js is a powerful, open-source JavaScript library widely used for
+          creating dynamic, high-performance web and mobile application user
+          interfaces...
+        </p>
+
+        <p class="text-white/90 leading-relaxed">
+          At Next Generation Technologies (Shashwat India), we have a dedicated
+          team of expert React.js developers...
+        </p>
+      </div>
+
+      <!-- RIGHT BOX -->
+      <div class="bg-[#078ccc]/70 border border-[#0aa7d1] rounded-lg p-8 text-center backdrop-blur">
+
+        <h3 class="text-2xl font-semibold mb-3">
+          Want to know more about <br>
+          React.js developers Noida that <br>
+          can help put your business?
+        </h3>
+
+        <a href="../Components/contact.html"
+          class="inline-block bg-orange-500 hover:bg-orange-600 text-white text-lg font-semibold px-8 py-3 rounded-md mt-4 transition">
+          Enquiry Now
+        </a>
+
+        <h4 class="text-xl font-semibold mt-6 mb-3">
+          What Happens Next
+        </h4>
+
+        <div class="flex flex-col items-center">
+          <img src="https://cdn-icons-png.flaticon.com/512/906/906334.png" class="w-16 h-16 mb-3" alt="Icon">
+
+          <p class="text-white/90 leading-relaxed text-sm">
+            Our experts will call you back and get in touch with you...
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+
+  <!-- 🧠 WHY REACT NATIVE SECTION -->
+  <section class="py-20 px-8 md:px-20">
+    <div data-aos="fade-up" class="text-center mb-14">
+      <h2 class="text-4xl font-bold text-blue-900 mb-4">Why Choose React Native?</h2>
+      <p class="text-gray-600 max-w-2xl mx-auto">
+        A single codebase for Android and iOS — faster development, consistent design, and top-tier performance.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-10">
+      <div data-aos="zoom-in"
+        class="p-8 bg-gradient-to-br from-blue-50 to-orange-50 rounded-2xl shadow-md hover:shadow-xl transition">
+        <img src="https://cdn-icons-png.flaticon.com/512/709/709496.png" class="w-16 mx-auto mb-4" />
+        <h3 class="text-xl font-semibold text-blue-900 mb-2">Cross-Platform</h3>
+        <p class="text-gray-600">Develop once, run on both iOS and Android — saving time, cost, and effort.</p>
+      </div>
+      <div data-aos="zoom-in" data-aos-delay="100"
+        class="p-8 bg-gradient-to-br from-blue-50 to-orange-50 rounded-2xl shadow-md hover:shadow-xl transition">
+        <img src="https://cdn-icons-png.flaticon.com/512/1055/1055646.png" class="w-16 mx-auto mb-4" />
+        <h3 class="text-xl font-semibold text-blue-900 mb-2">Native Performance</h3>
+        <p class="text-gray-600">Get near-native speed and smooth UI with React Native’s powerful architecture.</p>
+      </div>
+      <div data-aos="zoom-in" data-aos-delay="200"
+        class="p-8 bg-gradient-to-br from-blue-50 to-orange-50 rounded-2xl shadow-md hover:shadow-xl transition">
+        <img src="https://cdn-icons-png.flaticon.com/512/1008/1008977.png" class="w-16 mx-auto mb-4" />
+        <h3 class="text-xl font-semibold text-blue-900 mb-2">Reusable Components</h3>
+        <p class="text-gray-600">Use modular components to ensure consistent UI and faster feature updates.</p>
+      </div>
+    </div>
+  </section>
+  <section class="w-full py-16 px-6 md:px-20 bg-white">
+
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+
+      <!-- LEFT IMAGE -->
+      <div class="flex justify-center">
+        <img src="../images/react1.jpg" alt="React.js Graphic" class="w-full max-w-xl rounded-lg shadow-md">
+      </div>
+
+      <!-- RIGHT CONTENT -->
+      <div>
+        <h2 class="text-4xl font-bold text-blue-900 mb-6">
+          USPs of Our React.js <br> Development Solutions
+        </h2>
+
+        <ul class="space-y-6 text-gray-700">
+
+          <!-- Point 1 -->
+          <li class="flex items-start gap-4">
+            <div class="w-10 h-5 flex justify-center items-center bg-orange-600 text-white rounded-full">
+              <i class="fas fa-angle-right"></i>
+            </div>
+            <p class="leading-relaxed">
+              End-to-end React.js development — from design, build, and testing to
+              deployment — at competitive rates without compromising quality.
+            </p>
+          </li>
+
+          <!-- Point 2 -->
+          <li class="flex items-start gap-4">
+            <div class="w-10 h-5 flex justify-center items-center bg-orange-600 text-white rounded-full">
+              <i class="fas fa-angle-right  "></i>
+            </div>
+            <p class="leading-relaxed">
+              Every project is handled by a dedicated team of experienced React.js
+              developers, UI/UX designers, QA engineers, DevOps experts, and a
+              project manager.
+            </p>
+          </li>
+
+          <!-- Point 3 -->
+          <li class="flex items-start gap-4">
+            <div class="w-10 h-5 flex justify-center items-center bg-orange-600 text-white rounded-full">
+              <i class="fas fa-angle-right"></i>
+            </div>
+            <p class="leading-relaxed">
+              We hire only senior-level React.js developers with proven
+              experience, ensuring world-class standards in every solution we
+              deliver.
+            </p>
+          </li>
+
+          <!-- Point 4 -->
+          <li class="flex items-start gap-4">
+            <div class="w-10 h-5 flex justify-center items-center bg-orange-600 text-white rounded-full">
+              <i class="fas fa-angle-right"></i>
+            </div>
+            <p class="leading-relaxed">
+              Your dedicated project manager will act as a single point of contact,
+              keeping you updated on progress and ensuring smooth communication.
+            </p>
+          </li>
+
+        </ul>
+      </div>
+
+    </div>
+
+  </section>
+  <section class="w-full py-16 px-6 md:px-20 bg-white">
+
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+
+      <!-- LEFT CONTENT -->
+      <div>
+        <!-- Heading -->
+        <h2 class="text-4xl font-bold text-blue-900 leading-tight mb-10">
+          Why Choose React.js for Your <br> Business?
+        </h2>
+
+        <!-- Feature 1 -->
+        <div class="mb-8">
+          <h3 class="text-xl font-semibold text-orange-600 mb-2">Exceptional Flexibility</h3>
+          <p class="text-gray-700 leading-relaxed">
+            React.js seamlessly integrates with other frameworks and programming
+            languages, making it ideal for diverse, scalable solutions tailored to
+            your business needs.
+          </p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="mb-8">
+          <h3 class="text-xl font-semibold text-orange-600 mb-2">Performance-Optimized Applications</h3>
+          <p class="text-gray-700 leading-relaxed">
+            React.js delivers lightning-fast web and mobile apps with reduced load
+            times thanks to its virtual DOM and support for performance-boosting
+            plugins.
+          </p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div>
+          <h3 class="text-xl font-semibold text-orange-600 mb-2">SEO-Friendly Architecture</h3>
+          <p class="text-gray-700 leading-relaxed">
+            With server-side rendering and efficient rendering capabilities,
+            React.js makes your web apps more discoverable and rank better in
+            search engines — driving more organic traffic.
+          </p>
+        </div>
+      </div>
+
+      <!-- RIGHT IMAGE -->
+      <div class="flex justify-center">
+        <img src="../images/react2.jpg" alt="React.js Business Image" class="rounded-lg shadow-md w-full max-w-xl">
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- 🚀 CTA SECTION -->
+  <section class="py-24 text-center bg-gradient-to-r from-blue-900 to-orange-600 text-white px-8 ">
+    <div data-aos="zoom-in" class="max-w-2xl mx-auto">
+      <h2 class="text-4xl font-bold mb-6">Let’s Build Something Amazing</h2>
+      <p class="text-gray-200 mb-8">
+        Partner with DigiKnox to turn your app idea into reality using React Native — performance, design, and
+        innovation in one place.
+      </p>
+      <button class="bg-white hover:bg-gray-100 text-blue-900 font-semibold px-8 py-3 rounded-full transition">
+        Get Started Today
+      </button>
+    </div>
+  </section>
+
+  <!-- AOS SCRIPT -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true,
+    });
+  </script>
+
+
+  <!-- ANIMATION STYLES -->
+  <style>
+    @keyframes bounce-slow {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-10px);
+      }
+    }
+
+    .animate-bounce-slow {
+      animation: bounce-slow 3s infinite;
+    }
+  </style>
+
+  <footer class="bg-[#002060] text-white text-center py-5">
+    <p>© 2025 DigiKnox. All Rights Reserved.</p>
+  </footer>
+  <!-- Dropdown Script -->
+
+</body>
+
+</html>

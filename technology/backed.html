@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DigiKnox | Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+      }
+      .dropdown {
+        display: none;
+      }
+      .dropdown.active {
+        display: block;
+      }
+    </style>
+
+  
+  </head>
+
+  <body class="wave-bg">
+  
+ <header class="bg-white text-[#002060] shadow-md fixed top-0 left-0 w-full z-50">
+  <div class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+    <!-- Logo and Heading -->
+    <a href="index.html" class="flex items-center space-x-3">
+      <img src="../images/logo2.jpeg" alt="DigiKnox Logo" class="w-12 h-12 object-contain">
+      <span class="text-2xl font-bold tracking-wide">DigiKnox AI Soft Solutions</span>
+    </a>
+    <!-- Mobile Menu Button -->
+    <button id="mobileMenuBtn" class="lg:hidden focus:outline-none" aria-label="Toggle menu">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+        viewBox="0 0 24 24">
+        <path d="M4 6h16M4 12h16M4 18h16"></path>
+      </svg>
+    </button>
+
+    <!-- Navigation -->
+    <nav>
+      <ul id="navMenu" class="hidden lg:flex items-center space-x-8 text-blue-900 font-medium relative">
+        <li><a href="../Components/index.html" class="hover:text-orange-400">Home</a></li>
+        <li><a href="../Components/about.html" class="hover:text-orange-400">About</a></li>
+
+        <!-- Services Dropdown -->
+        <li class="relative">
+          <button id="servicesDropdownBtn"
+            class="flex items-center hover:text-orange-400 focus:outline-none"
+            aria-haspopup="true" aria-expanded="false">
+            Services
+            <svg class="w-4 h-4 ml-1 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+
+          <ul id="servicesMenu"
+            class="hidden absolute left-0 mt-2 bg-white text-gray-700 rounded-lg shadow-lg w-56 transition-all"
+            aria-label="submenu">
+            <li><a href="../Services/ai-development.html" class="block px-4 py-2 hover:bg-gray-100">AI Development</a></li>
+            <li><a href="../Services/iot-development.html" class="block px-4 py-2 hover:bg-gray-100">IoT Development</a></li>
+            <li><a href="../Services/erp-solutions.html" class="block px-4 py-2 hover:bg-gray-100">ERP Solutions</a></li>
+            <li><a href="../Services/mobile-app-development.html" class="block px-4 py-2 hover:bg-gray-100">Mobile App Development</a></li>
+            <li><a href="../Services/website-development.html" class="block px-4 py-2 hover:bg-gray-100">Website Development</a></li>
+            <li><a href="../Services/software-development.html" class="block px-4 py-2 hover:bg-gray-100">Software Development</a></li>
+          </ul>
+        </li>
+
+        <!-- Technology Dropdown -->
+        <li class="relative">
+          <button id="techDropdownBtn"
+            class="flex items-center hover:text-orange-400 focus:outline-none"
+            aria-haspopup="true" aria-expanded="false">
+            Technology
+            <svg class="w-4 h-4 ml-1 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+
+         <ul id="techMenu"
+  class="hidden absolute left-0 mt-2 bg-white text-gray-700 rounded-lg shadow-lg w-56 transition-all"
+  aria-label="submenu">
+
+  <!-- Frontend -->
+  <li>
+    <a href="../technology/frontend.html"
+      class="block px-4 py-2 hover:bg-gray-100">
+    Frontend
+    </a>
+  </li>
+
+  <!-- Backend -->
+  <li>
+    <a href="../technology/backed.html"
+      class="block px-4 py-2 hover:bg-gray-100">
+            Backend
+
+    </a>
+  </li>
+
+  <!-- UI/UX Desinging-->
+  <li>
+    <a href="../technology/reactjs.html"
+      class="block px-4 py-2 hover:bg-gray-100">
+      UI/UX Design
+    </a>
+  </li>
+
+  
+  <!-- Cloud Computing  -->
+  <li>
+    <a href="../technology/Aws.html"
+      class="block px-4 py-2 hover:bg-gray-100">
+  cloud 
+    </a>
+  </li>
+
+</ul>
+
+
+        <li><a href="../Components/career.html" class="hover:text-orange-400">Career</a></li>
+        <li>
+          <a href="../Components/contact.html"
+            class="bg-orange-500 hover:bg-orange-600 text-white font-semibold px-4 py-2 rounded-full transition">
+            Contact
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="lg:hidden bg-[#002060] text-white px-6 py-4 hidden">
+    <ul class="space-y-4 font-medium">
+      <li><a href="index.html" class="block hover:text-orange-400">Home</a></li>
+      <li><a href="about.html" class="block hover:text-orange-400">About</a></li>
+
+      <!-- Mobile Services Dropdown -->
+      <li>
+        <button id="mobileServicesBtn"
+          class="w-full flex justify-between items-center hover:text-orange-400 focus:outline-none">
+          Services
+          <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+            xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        <ul id="mobileServicesMenu" class="hidden mt-2 space-y-2 pl-4 border-l border-gray-300 text-gray-200">
+          <li><a href="../Services/ai-development.html" class="block hover:text-orange-400">AI Development</a></li>
+          <li><a href="../Services/iot-development.html" class="block hover:text-orange-400">IoT Development</a></li>
+          <li><a href="../Services/erp-solutions.html" class="block hover:text-orange-400">ERP Solutions</a></li>
+          <li><a href="../Services/mobile-app-development.html" class="block hover:text-orange-400">Mobile App Development</a></li>
+          <li><a href="../Services/website-development.html" class="block hover:text-orange-400">Website Development</a></li>
+          <li><a href="../Services/software-development.html" class="block hover:text-orange-400">Software Development</a></li>
+        </ul>
+      </li>
+
+      <!-- Mobile Technology Dropdown -->
+      <li>
+        <button id="mobileTechBtn"
+          class="w-full flex justify-between items-center hover:text-orange-400 focus:outline-none">
+          Technology
+          <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+            xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+       <ul id="mobileTechMenu" class="hidden bg-gray-900 rounded-lg mt-2 py-2 space-y-1 text-gray-100">
+  <!-- Frontend -->
+  <li>
+    <a href="../technology/frontend.html"
+      class="block px-4 py-2 hover:bg-gray-100">
+    Frontend
+    </a>
+  </li>
+
+  <!-- Backend -->
+  <li>
+    <a href="../technology/backed.html"
+      class="block px-4 py-2 hover:bg-gray-100">
+            Backend
+
+    </a>
+  </li>
+
+  <!-- UI/UX Desinging-->
+  <li>
+    <a href="../technology/reactjs.html"
+      class="block px-4 py-2 hover:bg-gray-100">
+      UI/UX Design
+    </a>
+  </li>
+
+  
+  <!-- Cloud Computing  -->
+  <li>
+    <a href="../technology/Aws.html"
+      class="block px-4 py-2 hover:bg-gray-100">
+  cloud 
+    </a>
+  </li>
+
+</ul>
+
+
+      </li>
+
+      <li><a href="../Components/career.html" class="block hover:text-orange-400">Career</a></li>
+      <li><a href="../Components/contact.html"
+          class="block bg-orange-500 hover:bg-orange-600 text-white font-semibold px-4 py-2 rounded-full transition text-center">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+
+<!-- ===== SCRIPT ===== -->
+<script>
+  // ===== Desktop Dropdown: Services =====
+  const servicesDropdownBtn = document.getElementById("servicesDropdownBtn");
+  const servicesMenu = document.getElementById("servicesMenu");
+  servicesDropdownBtn.addEventListener("click", (e) => {
+    e.preventDefault();
+    servicesMenu.classList.toggle("hidden");
+    techMenu.classList.add("hidden");
+  });
+
+  // ===== Desktop Dropdown: Technology =====
+  const techDropdownBtn = document.getElementById("techDropdownBtn");
+  const techMenu = document.getElementById("techMenu");
+  techDropdownBtn.addEventListener("click", (e) => {
+    e.preventDefault();
+    techMenu.classList.toggle("hidden");
+    servicesMenu.classList.add("hidden");
+  });
+
+  // ===== Close dropdown when clicking outside =====
+  document.addEventListener("click", (e) => {
+    if (!e.target.closest("#servicesDropdownBtn") && !e.target.closest("#servicesMenu")) {
+      servicesMenu.classList.add("hidden");
+    }
+    if (!e.target.closest("#techDropdownBtn") && !e.target.closest("#techMenu")) {
+      techMenu.classList.add("hidden");
+    }
+  });
+
+  // ===== Mobile Menu Toggle =====
+  const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+  const mobileMenu = document.getElementById("mobileMenu");
+  mobileMenuBtn.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+  });
+
+  // ===== Mobile Dropdowns =====
+  const mobileServicesBtn = document.getElementById("mobileServicesBtn");
+  const mobileServicesMenu = document.getElementById("mobileServicesMenu");
+  mobileServicesBtn.addEventListener("click", () => {
+    mobileServicesMenu.classList.toggle("hidden");
+  });
+
+  const mobileTechBtn = document.getElementById("mobileTechBtn");
+  const mobileTechMenu = document.getElementById("mobileTechMenu");
+  mobileTechBtn.addEventListener("click", () => {
+    mobileTechMenu.classList.toggle("hidden");
+  });
+</script>
+
+
+
+
+
+
+<!-- Breadcrumb -->
+<nav class="text-sm px-8 py-6 opacity-80 ">
+  <a href="../Components/index.html" class="text-gray-300">Home</a>
+  <span class="mx-1">›</span>
+  <a href="../Services/service.html" class="text-gray-300">Services</a>
+  <span class="mx-1">›</span>
+  <span class="text-gray-500">Backend Development</span>
+</nav>
+
+
+
+
+<!-- Hero Section -->
+<section 
+  class="flex flex-col lg:flex-row justify-between px-8 py-12 pt-20 gap-10 bg-cover bg-center"
+
+  style="background-image: url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1950&q=80');"
+>
+
+  <!-- Left Side -->
+  <div class="max-w-lg bg-white/10 backdrop-blur-md p-6 rounded-xl">
+    <h1 class="text-5xl font-bold leading-tight text-orange-600 drop-shadow-lg">
+      Backend Development<br />Services
+    </h1>
+
+    <p class="mt-6 text-lg leading-relaxed text-gray-100">
+      Since 2004, we’ve been building secure, scalable, and high-performance backend
+      systems for web and mobile applications. From databases to APIs, we ensure seamless
+      data flow, security, and reliability.
+    </p>
+
+    <!-- CTA Button -->
+    <a
+      href="../Components/contact.html"
+      class="inline-flex items-center mt-6 bg-orange-600 text-white font-semibold py-3 px-6 rounded-full hover:bg-orange-700 transition"
+    >
+      Get Free Consultation
+      <i class="ri-arrow-right-line ml-3 text-xl"></i>
+    </a>
+  </div>
+
+  <!-- Testimonial Card -->
+  <div class="bg-white text-black rounded-2xl p-8 w-full lg:w-96 shadow-xl">
+    <div>
+      <img
+        src="https://cdn-icons-png.flaticon.com/512/3177/3177440.png"
+        class="w-20 h-20 rounded-full object-cover"
+        alt="Client photo"
+      />
+    </div>
+
+    <p class="mt-4 text-gray-700 leading-relaxed">
+      Outstanding results, clear communication, and a dedicated team.
+      We’re extremely satisfied with their IT services.
+    </p>
+
+    <p class="mt-3 font-semibold">– Jonathan</p>
+
+    <!-- Ratings -->
+    <div class="flex justify-between mt-6">
+      <div>
+        <div class="text-lg text-orange-600">⭐⭐⭐⭐⭐</div>
+        <p class="text-gray-500 text-sm">Rated 4.8/5 on G2</p>
+      </div>
+
+      <div>
+        <div class="text-lg text-orange-600">⭐⭐⭐⭐⭐</div>
+        <p class="text-gray-500 text-sm">Rated 4.9/5 on Clutch</p>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- Partners Logos -->
+<section class="flex justify-center gap-8 py-16 bg-white">
+  
+  <!-- Card 1 -->
+  <div class="p-4 bg-white rounded-xl shadow-md hover:shadow-xl hover:scale-105 transition-all duration-300">
+    <img src="https://cdn-icons-png.flaticon.com/512/732/732221.png" class="w-20 opacity-80" />
+  </div>
+
+  <!-- Card 2 -->
+  <div class="p-4 bg-white rounded-xl shadow-md hover:shadow-xl hover:scale-105 transition-all duration-300">
+    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968350.png" class="w-20 opacity-80" />
+  </div>
+
+  <!-- Card 3 -->
+  <div class="p-4 bg-white rounded-xl shadow-md hover:shadow-xl hover:scale-105 transition-all duration-300">
+    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968866.png" class="w-20 opacity-80" />
+  </div>
+
+  <!-- Card 4 -->
+  <div class="p-4 bg-white rounded-xl shadow-md hover:shadow-xl hover:scale-105 transition-all duration-300">
+    <img src="https://cdn-icons-png.flaticon.com/512/888/888859.png" class="w-20 opacity-80" />
+  </div>
+
+</section>
+<section class="px-8 lg:px-24 py-20 bg-white">
+  
+  <!-- PAGE TITLE -->
+  <h2 class="text-4xl font-extrabold text-blue-900 mb-4">
+    Our Custom Backend Development Services
+  </h2>
+
+  <p class="text-gray-700 max-w-3xl mb-12">
+    As a leading backend web development company, we specialize in building excellent backend 
+    solutions that add value to your business. Our innovative and creative teams deliver 
+    projects with excellence.
+  </p>
+
+  <!-- 2 COLUMN CARDS -->
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+    <!-- Card 1 -->
+    <div class="p-8 rounded-2xl shadow-md border border-gray-200 bg-white">
+      <h3 class="text-xl font-bold text-blue-900">Web Application Development</h3>
+
+      <!-- Yellow underline -->
+      <div class="h-1 w-24 bg-orange-600 mt-2 mb-6"></div>
+
+      <p class="text-gray-600 mb-6">
+        We help businesses build robust web-based applications using modern technologies 
+        while keeping costs low.
+      </p>
+
+      <ul class="space-y-3 text-gray-700">
+        <li class="flex items-center gap-2">
+          <span class="text-orange-600 text-lg">✔</span> Seamless user experiences.
+        </li>
+        <li class="flex items-center gap-2">
+          <span class="text-orange-600 text-lg">✔</span> Enhanced app flexibility and usability.
+        </li>
+        <li class="flex items-center gap-2">
+          <span class="text-orange-600 text-lg">✔</span> Data protection with advanced security.
+        </li>
+      </ul>
+
+      <a href="../Services/website-development.html"
+         class="text-blue-900 mt-4 inline-flex items-center font-semibold hover:underline">
+        Know More →
+      </a>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="p-8 rounded-2xl shadow-md border border-gray-200 bg-white">
+      <h3 class="text-xl font-bold text-blue-900">ERP/CRM Development</h3>
+
+      <!-- Yellow underline -->
+      <div class="h-1 w-24 bg-orange-600 mt-2 mb-6"></div>
+
+      <p class="text-gray-700 mb-6">
+        We help you enhance your existing ERPs or CRMs for better reporting, 
+        usability, and performance.
+      </p>
+
+      <ul class="space-y-3 text-gray-700">
+        <li class="flex items-center gap-2">
+          <span class="text-orange-600 text-lg">✔</span> Build robust database architectures.
+        </li>
+        <li class="flex items-center gap-2">
+          <span class="text-orange-600 text-lg">✔</span> Implement advanced security protocols.
+        </li>
+        <li class="flex items-center gap-2">
+          <span class="text-orange-600 text-lg">✔</span> Expertise in ERP/CRM integrations.
+        </li>
+      </ul>
+
+      <a href="../Services/erp-solutions.html"
+         class="text-blue-900 mt-4 inline-flex items-center font-semibold hover:underline">
+        Know More →
+      </a>
+    </div>
+
+  </div>
+
+</section>
+<section class="px-8 lg:px-24 py-12 bg-white">
+
+  <!-- GRID (2 columns on desktop) -->
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+    <!-- CARD 1 -->
+    <div class="p-8 bg-white rounded-2xl shadow-md border border-gray-200">
+      <h3 class="text-xl font-bold text-blue-900">Mobile App Development</h3>
+
+      <!-- orange underline -->
+      <div class="h-1 w-24 bg-orange-600 mt-2 mb-6"></div>
+
+      <p class="text-gray-600 mb-6">
+        Get intuitive & intelligent information flow for your mobile app users with our backend
+        development services.
+      </p>
+
+      <ul class="space-y-3 text-gray-700">
+        <li class="flex items-center gap-2">
+          <span class="text-orange-600 text-lg">✔</span>
+          Native or cross-platform systems.
+        </li>
+        <li class="flex items-center gap-2">
+          <span class="text-orange-600 text-lg">✔</span>
+          Secure and reliable architectures.
+        </li>
+        <li class="flex items-center gap-2">
+          <span class="text-orange-600 text-lg">✔</span>
+          Seamless experience across multiple devices.
+        </li>
+      </ul>
+
+      <a href="../Services/mobile-app-development.html"
+         class="text-blue-900 font-semibold mt-4 inline-flex items-center hover:text-orange-600 transition">
+        Know More →
+      </a>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="p-8 bg-white rounded-2xl shadow-md border border-gray-200">
+      <h3 class="text-xl font-bold text-blue-900">API Integration Services</h3>
+
+      <!-- orange underline -->
+      <div class="h-1 w-24 bg-orange-600 mt-2 mb-6"></div>
+
+      <p class="text-gray-600 mb-6">
+        As a leading backend development company, we offer reliable API development &
+        integration services for our clients.
+      </p>
+
+      <ul class="space-y-3 text-gray-700">
+        <li class="flex items-center gap-2">
+          <span class="text-orange-600 text-lg">✔</span>
+          Ensure flawless API performance.
+        </li>
+        <li class="flex items-center gap-2">
+          <span class="text-orange-600 text-lg">✔</span>
+          Expertly integrate third-party APIs.
+        </li>
+        <li class="flex items-center gap-2">
+          <span class="text-orange-600 text-lg">✔</span>
+          Enable real-time data synchronization.
+        </li>
+      </ul>
+
+      <a href="../Components/index.html"
+         class="text-blue-900 font-semibold mt-4 inline-flex items-center hover:text-orange-600 transition">
+        Know More →
+      </a>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="p-8 bg-white rounded-2xl shadow-md border border-gray-200">
+      <h3 class="text-xl font-bold text-blue-900">Custom Backend Solutions</h3>
+
+      <!-- underline -->
+      <div class="h-1 w-24 bg-orange-600 mt-2 mb-6"></div>
+
+      <p class="text-gray-600 mb-6">
+        We develop custom-built backend solutions tailored for your business needs with high
+        performance and security.
+      </p>
+
+      <ul class="space-y-3 text-gray-700">
+        <li class="flex items-center gap-2">
+          <span class="text-orange-600 text-lg">✔</span>
+          Fully tailored backend systems.
+        </li>
+        <li class="flex items-center gap-2">
+          <span class="text-orange-600 text-lg">✔</span>
+          Secure and scalable infrastructures.
+        </li>
+        <li class="flex items-center gap-2">
+          <span class="text-orange-600 text-lg">✔</span>
+          Designed for long-term growth.
+        </li>
+      </ul>
+
+      <a href="../technology/backed.html"
+         class="text-blue-900 font-semibold mt-4 inline-flex items-center hover:text-orange-600 transition">
+        Know More →
+      </a>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="p-8 bg-white rounded-2xl shadow-md border border-gray-200">
+      <h3 class="text-xl font-bold text-blue-900">Backend Refactoring</h3>
+
+      <!-- underline -->
+      <div class="h-1 w-24 bg-orange-600 mt-2 mb-6"></div>
+
+      <p class="text-gray-600 mb-6">
+        Need an optimum backend performance solution? Our teams help redesign backend
+        infrastructure for better speed & efficiency.
+      </p>
+
+      <ul class="space-y-3 text-gray-700">
+        <li class="flex items-center gap-2">
+          <span class="text-orange-600 text-lg">✔</span>
+          Improve backend performance.
+        </li>
+        <li class="flex items-center gap-2">
+          <span class="text-orange-600 text-lg">✔</span>
+          Remove legacy bottlenecks.
+        </li>
+        <li class="flex items-center gap-2">
+          <span class="text-orange-600 text-lg">✔</span>
+          Upgrade system architecture.
+        </li>
+      </ul>
+
+      <a href="../technology/backed.html"
+         class="text-blue-900 font-semibold mt-4 inline-flex items-center hover:text-orange-600 transition">
+        Know More →
+      </a>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- Services & Tech Stacks Section -->
+<section class="bg-slate-50 py-16">
+  <div class="max-w-6xl mx-auto px-4 lg:px-8">
+    <!-- Top heading -->
+    <div class="max-w-3xl">
+      <h2 class="text-3xl sm:text-4xl font-bold text-blue-900">
+        Expertise of Our Backend Developers
+      </h2>
+      <p class="mt-4 text-slate-600">
+        We proudly occupy the top slot among application development companies.
+        Along with backend development, we provide a wide range of services that
+        help businesses build secure, scalable, and modern applications.
+      </p>
+    </div>
+
+    <!-- First row of cards -->
+    <div class="mt-10 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+      <!-- Card 1 -->
+      <div
+        class="h-full bg-white rounded-2xl border border-slate-200 p-6 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-xl hover:border-orange-600"
+      >
+        <h3 class="text-lg font-semibold text-blue-900">
+          Front-end Development
+        </h3>
+        <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+          Design and develop client-side applications with outstanding UI/UX
+          that deliver smooth, engaging user experiences across devices.
+        </p>
+      </div>
+
+      <!-- Card 2 -->
+      <div
+        class="h-full bg-white rounded-2xl border border-slate-200 p-6 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-xl hover:border-orange-600"
+      >
+        <h3 class="text-lg font-semibold text-blue-900">
+          Full-stack Development
+        </h3>
+        <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+          Utilize full-stack development expertise for building robust front-end
+          and back-end solutions with seamless integration.
+        </p>
+      </div>
+
+      <!-- Card 3 -->
+      <div
+        class="h-full bg-white rounded-2xl border border-slate-200 p-6 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-xl hover:border-orange-600"
+      >
+        <h3 class="text-lg font-semibold text-blue-900">
+          Serverless Development
+        </h3>
+        <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+          Build and deploy applications without server management, ensuring
+          better scalability, performance, and reduced operational overhead.
+        </p>
+      </div>
+
+      <!-- Card 4 -->
+      <div
+        class="h-full bg-white rounded-2xl border border-slate-200 p-6 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-xl hover:border-orange-600"
+      >
+        <h3 class="text-lg font-semibold text-blue-900">
+          Application Modernization
+        </h3>
+        <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+          Transform legacy applications into modern, cloud-ready solutions with
+          improved performance, security, and user experience.
+        </p>
+      </div>
+    </div>
+
+    <!-- Second heading inside same section -->
+    <div class="mt-16 max-w-3xl">
+      <h3 class="text-2xl sm:text-3xl font-bold text-blue-900">
+        Bringing Innovation with the Latest Tech Stacks
+      </h3>
+    </div>
+
+    <!-- Second row of cards -->
+    <div class="mt-8 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+      <!-- Card 5 -->
+      <div
+        class="h-full bg-white rounded-2xl border border-slate-200 p-6 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-xl hover:border-orange-600"
+      >
+        <h4 class="text-lg font-semibold text-blue-900">
+          Artificial Intelligence (AI)
+        </h4>
+        <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+          Implement AI solutions for predictive analytics, automation, and
+          intelligent workflows using machine learning and data-driven models.
+        </p>
+      </div>
+
+      <!-- Card 6 -->
+      <div
+        class="h-full bg-white rounded-2xl border border-slate-200 p-6 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-xl hover:border-orange-600"
+      >
+        <h4 class="text-lg font-semibold text-blue-900">
+          Robotic Process Automation (RPA)
+        </h4>
+        <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+          Deploy software robots to automate repetitive tasks in customer
+          service, data management, HR, and enterprise workflows.
+        </p>
+      </div>
+
+      <!-- Card 7 -->
+      <div
+        class="h-full bg-white rounded-2xl border border-slate-200 p-6 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-xl hover:border-orange-600"
+      >
+        <h4 class="text-lg font-semibold text-blue-900">
+          Internet of Things (IoT)
+        </h4>
+        <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+          Build smart IoT platforms with secure device connectivity, real-time
+          data streaming, and powerful analytics for enterprises.
+        </p>
+      </div>
+
+      <!-- Card 8 -->
+      <div
+        class="h-full bg-white rounded-2xl border border-slate-200 p-6 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-xl hover:border-orange-600"
+      >
+        <h4 class="text-lg font-semibold text-blue-900">
+          AR &amp; VR Solutions
+        </h4>
+        <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+          Create immersive AR/VR experiences for training, navigation,
+          simulations, and interactive user engagement across industries.
+        </p>
+      </div>
+
+      <!-- Card 9 -->
+      <div
+        class="h-full bg-white rounded-2xl border border-slate-200 p-6 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-xl hover:border-orange-600"
+      >
+        <h4 class="text-lg font-semibold text-blue-900">
+          Blockchain Development
+        </h4>
+        <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+          Develop secure, scalable, and decentralized blockchain applications
+          for enterprises, startups, and government agencies.
+        </p>
+      </div>
+
+      <!-- Card 10 -->
+      <div
+        class="h-full bg-white rounded-2xl border border-slate-200 p-6 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-xl hover:border-orange-600"
+      >
+        <h4 class="text-lg font-semibold text-blue-900">
+          OTT Development
+        </h4>
+        <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+          Build OTT platforms to deliver and monetize digital content across
+          multiple devices with smooth streaming experiences.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="bg-white py-20 px-6 lg:px-24">
+
+  <!-- TITLE -->
+  <h2 class="text-4xl lg:text-4xl font-semibold text-center text-blue-900 mb-6">
+    Python Development Services 
+  </h2>
+
+  <!-- DESCRIPTION -->
+  <p class="text-gray-600 max-w-4xl mx-auto text-center leading-relaxed mb-16">
+    As a leading <strong>Python development company in Noida Extension</strong>,
+    Next Generation Technologies (Shashwat India) delivers high-quality,
+    scalable, and secure Python applications for businesses of all sizes.
+    We specialize in rapid development, AI/ML integration, and enterprise-grade
+    solutions that help you stay ahead in the digital landscape.
+    Our wide range of services includes:
+  </p>
+
+  <!-- CARDS GRID -->
+  <div class="grid md:grid-cols-3 gap-10">
+
+    <!-- CARD 1 -->
+    <div class="bg-white rounded-xl shadow-md p-10 text-center hover:shadow-xl hover:-translate-y-1 transition">
+      <img src="https://cdn-icons-png.flaticon.com/512/1828/1828817.png" class="mx-auto w-16 mb-6" />
+      <h3 class="text-xl font-semibold text-blue-900 mb-3">Tailor-Made Python Development</h3>
+      <p class="text-gray-600 leading-relaxed">
+        Custom-built Python applications designed to meet your business needs with high performance.
+      </p>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="bg-white rounded-xl shadow-md p-10 text-center hover:shadow-xl hover:-translate-y-1 transition">
+      <img src="https://cdn-icons-png.flaticon.com/512/3524/3524659.png" class="mx-auto w-16 mb-6" />
+      <h3 class="text-xl font-semibold text-blue-900 mb-3">Python Maintenance & Support</h3>
+      <p class="text-gray-600 leading-relaxed">
+        24×7 Python application support, updates, security patches, and performance optimization.
+      </p>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="bg-white rounded-xl shadow-md p-10 text-center hover:shadow-xl hover:-translate-y-1 transition">
+      <img src="https://cdn-icons-png.flaticon.com/512/3600/3600910.png" class="mx-auto w-16 mb-6" />
+      <h3 class="text-xl font-semibold text-blue-900 mb-3">Python Hybrid Programming</h3>
+      <p class="text-gray-600 leading-relaxed">
+        Integration of Python with Java, C#, PHP, and other technologies for hybrid applications.
+      </p>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="bg-white rounded-xl shadow-md p-10 text-center hover:shadow-xl hover:-translate-y-1 transition">
+      <img src="https://cdn-icons-png.flaticon.com/512/2721/2721128.png" class="mx-auto w-16 mb-6" />
+      <h3 class="text-xl font-semibold text-blue-900 mb-3">Enterprise Python Solutions</h3>
+      <p class="text-gray-600 leading-relaxed">
+        Enterprise-grade Python web and app development solutions with scalability and efficiency.
+      </p>
+    </div>
+
+    <!-- CARD 5 -->
+    <div class="bg-white rounded-xl shadow-md p-10 text-center hover:shadow-xl hover:-translate-y-1 transition">
+      <img src="https://cdn-icons-png.flaticon.com/512/190/190411.png" class="mx-auto w-16 mb-6" />
+      <h3 class="text-xl font-semibold text-blue-900 mb-3">QA & Testing Support</h3>
+      <p class="text-gray-600 leading-relaxed">
+        Testing and quality assurance to ensure your Python apps work perfectly across all devices.
+      </p>
+    </div>
+
+    <!-- CARD 6 -->
+    <div class="bg-white rounded-xl shadow-md p-10 text-center hover:shadow-xl hover:-translate-y-1 transition">
+      <img src="https://cdn-icons-png.flaticon.com/512/876/876019.png" class="mx-auto w-16 mb-6" />
+      <h3 class="text-xl font-semibold text-blue-900 mb-3">Upgradation & Migration Support</h3>
+      <p class="text-gray-600 leading-relaxed">
+        Seamless migration to Python or upgrading to the latest version with zero downtime.
+      </p>
+    </div>
+
+    <!-- CARD 7 -->
+    <div class="bg-white rounded-xl shadow-md p-10 text-center hover:shadow-xl hover:-translate-y-1 transition">
+      <img src="https://cdn-icons-png.flaticon.com/512/1048/1048949.png" class="mx-auto w-16 mb-6" />
+      <h3 class="text-xl font-semibold text-blue-900 mb-3">Python Machine Learning</h3>
+      <p class="text-gray-600 leading-relaxed">
+        Machine learning models, predictive analytics, and AI solutions powered by Python.
+      </p>
+    </div>
+
+    <!-- CARD 8 -->
+    <div class="bg-white rounded-xl shadow-md p-10 text-center hover:shadow-xl hover:-translate-y-1 transition">
+      <img src="https://cdn-icons-png.flaticon.com/512/609/609803.png" class="mx-auto w-16 mb-6" />
+      <h3 class="text-xl font-semibold text-blue-900 mb-3">CMS Development with Python</h3>
+      <p class="text-gray-600 leading-relaxed">
+        Scalable & easy-to-manage CMS solutions built using Python.
+      </p>
+    </div>
+
+    <!-- CARD 9 -->
+    <div class="bg-white rounded-xl shadow-md p-10 text-center hover:shadow-xl hover:-translate-y-1 transition">
+      <img src="https://cdn-icons-png.flaticon.com/512/320/320928.png" class="mx-auto w-16 mb-6" />
+      <h3 class="text-xl font-semibold text-blue-900 mb-3">Python IT Consultation</h3>
+      <p class="text-gray-600 leading-relaxed">
+        Expert guidance on Python architecture, strategy, and implementation.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="w-full py-16 px-6 md:px-20 bg-white">
+  <h2 class="text-center text-4xl font-bold text-blue-900 mb-12">
+    Reasons to Choose Next Generation Technologies.
+  </h2>
+
+  <div class="grid md:grid-cols-2 gap-12">
+
+    <!-- Integrity & Transparency -->
+    <div class="flex gap-6">
+      <div class="w-28 h-28 flex justify-center items-center bg-orange-600 text-white rounded-full">
+        <i class="fas fa-handshake text-8xl"></i>
+      </div>
+      <div>
+        <h3 class="text-2xl font-semibold text-blue-900 mb-2">Integrity and Transparency</h3>
+        <p class="text-gray-700 leading-relaxed">
+          We respect your privacy and ensure complete confidentiality for every project. 
+         
+    
+      </div>
+    </div>
+
+    <!-- Free No-Obligation Quote -->
+    <div class="flex gap-6">
+      <div class="w-28 h-28 flex justify-center items-center bg-orange-600 text-white rounded-full">
+        <i class="fas fa-file-signature text-8xl"></i>
+      </div>
+      <div>
+        <h3 class="text-2xl font-semibold text-blue-900 mb-2">Free No-Obligation Quote</h3>
+        <p class="text-gray-700 leading-relaxed">
+          Not sure if we’re the right fit? Share your requirements with us, and we’ll provide 
+          a detailed, no-obligation quote for your.
+        </p>
+      </div>
+    </div>
+
+    <!-- Experienced Python Developers -->
+    <div class="flex gap-6">
+      <div class="w-28 h-28 flex justify-center items-center bg-orange-600 text-white rounded-full">
+        <i class="fas fa-users text-8xl"></i>
+      </div>
+      <div>
+        <h3 class="text-2xl font-semibold text-blue-900 mb-2">Experienced Python Developers</h3>
+        <p class="text-gray-700 leading-relaxed">
+          Our developers have an average of 6+ years of professional experience .
+          
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>  
+
+<footer class="bg-[#002060] text-white text-center py-5">
+      <p>© 2025 DigiKnox. All Rights Reserved.</p>
+    </footer>
+    <!-- Dropdown Script -->
+ 
+  </body>
+</html>
